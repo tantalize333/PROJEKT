@@ -1,0 +1,13 @@
+data,typ,kategoria,kwota,opis
+2026-10-01,przychod,Stypendium,1200.00,Stypendium za październik
+2026-10-02,przychod,Praca,650.00,Praca dorywcza
+2026-10-03,wydatek,Jedzenie,85.50,Zakupy spożywcze
+2026-10-04,wydatek,Transport,60.00,Bilet miesięczny
+2026-10-06,wydatek,Nauka,49.90,Podręcznik do programowania
+2026-10-10,wydatek,Jedzenie,32.00,Obiad
+2026-10-15,wydatek,Rozrywka,45.00,Kino
+2026-10-20,wydatek,Mieszkanie,700.00,Opłata za pokój
+2026-11-01,przychod,Stypendium,1200.00,Stypendium za listopad
+2026-11-02,wydatek,Jedzenie,72.40,Zakupy spożywcze
+2026-11-03,wydatek,Transport,60.00,Bilet miesięczny
+2026-11-04,wydatek,Nauka,25.00,Notatniki
